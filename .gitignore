@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.gradle/
+build/
+.idea/
+.kotlin/
+local.properties
+*.apk
+*.aab
+.DS_Store
+Thumbs.db
